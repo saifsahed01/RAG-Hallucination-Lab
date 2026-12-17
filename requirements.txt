@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pypdf
+chromadb
+ollama
+pydantic
+python-multipart
+rank-bm25
+pytest
+httpx

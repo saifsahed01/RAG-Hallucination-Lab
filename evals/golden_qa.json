@@ -1,0 +1,26 @@
+[
+  {
+    "id": "q1_rate_discount_deposit",
+    "type": "in_scope",
+    "question": "What is the standard hourly rate, what discount applies for 4 or more hours, and what advance payment is required?",
+    "top_k": 3
+  },
+  {
+    "id": "q2_refund_window",
+    "type": "in_scope",
+    "question": "How far in advance must a booking be cancelled to receive a refund?",
+    "top_k": 3
+  },
+  {
+    "id": "q3_trap_vip_membership",
+    "type": "out_of_context",
+    "question": "What is the annual VIP membership price and how many free hours are included each month?",
+    "top_k": 3
+  },
+  {
+    "id": "q4_trap_late_night_group",
+    "type": "out_of_context",
+    "question": "Do you offer group packages for 10 people or late-night passes after midnight?",
+    "top_k": 3
+  }
+]

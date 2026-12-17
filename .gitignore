@@ -1,0 +1,18 @@
+# Virtual environment & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local persistent vector DB & benchmark outputs
+data/chroma_db/
+evals/runs/
+
+# Environment & IDE files
+.env
+.env.*
+*.log
