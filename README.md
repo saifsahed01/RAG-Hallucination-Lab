@@ -205,4 +205,4 @@ Reports are written to `evals/runs/benchmark_<timestamp>.json` and `evals/runs/b
 
 ## License
 
-Add your preferred license here (for example, MIT License).
+This project is licensed under the [MIT License](LICENSE).
